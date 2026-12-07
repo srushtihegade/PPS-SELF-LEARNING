@@ -1,11 +1,11 @@
 # PPS-SELF-LEARNING
 
-programming throught problem solving 
+programming through problem solving 
 
 ## Student Details 
 - Name : Srushti Hegade
 - Roll number : 01
-- course : programming throught problem solving
+- course : programming through problem solving
 - Department : CSE
 - Academic Year : 2026-2027
 
